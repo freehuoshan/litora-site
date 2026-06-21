@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="54" viewBox="0 0 180 54" role="img" aria-label="Get it on Google Play">
+  <rect width="180" height="54" rx="10" fill="#000"/>
+  <g transform="translate(18 14)">
+    <path d="M0 0.6C0 .2.4-.1.8.1l13.2 13L10.8 16 0 26.4C0 26 0 .9 0 .6z" fill="#00d2ff"/>
+    <path d="M.8.1l10 5.6 3.2 1.8-2.5 2.5L.8.1z" fill="#00f076"/>
+    <path d="M14 13.1l4.3 2.4c.9.5.9 1.9 0 2.4L14 20.3 11.5 17 14 13.1z" fill="#ffce00"/>
+    <path d="M.8 26.4l10.7-10.3 2.5 2.5-9.9 9.6c-.8.6-2 .2-2-.8z" fill="#ff3a44"/>
+  </g>
+  <g fill="#fff">
+    <text x="52" y="22" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#fff">GET IT ON</text>
+    <text x="52" y="40" font-family="Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#fff">Google Play</text>
+  </g>
+</svg>
